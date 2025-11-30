@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+# Efficient Task Manager Suite  
+A future-forward task orchestration platform engineered for high-velocity teams.  
+Built with a modern stack, optimized for clarity, and architected for impact.
 
-## Project info
+This solution elevates collaboration, accelerates execution, and transforms task management into a streamlined digital workflow.
 
-**URL**: https://lovable.dev/projects/8d9d291c-6b0b-48c1-a326-46d7503218c9
+---
 
-## How can I edit this code?
+## 🚀 Vision  
+In a landscape where time is the competitive edge, this system acts as a performance catalyst —  
+a centralized cockpit for managers, team leads, and members to create, assign, and execute tasks with corporate precision.
 
-There are several ways of editing your application.
+The platform empowers people, processes, and productivity.
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/8d9d291c-6b0b-48c1-a326-46d7503218c9) and start prompting.
+## 🧩 Core Features  
 
-Changes made via Lovable will be committed automatically to this repo.
+### 👨‍💼 Manager Portal  
+- Create and manage projects  
+- Add team leads & team members  
+- Assign ownership and track workload  
+- Real-time insights on progress metrics  
+- Approve workflows and orchestrate execution  
 
-**Use your preferred IDE**
+### 👨‍🏫 Team Lead Portal  
+- Create tasks under projects  
+- Assign tasks to members  
+- Manage deadlines, priorities, and workflow  
+- Approve status updates  
+- Monitor team performance in a single dashboard  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 👨‍🔧 Team Member Portal  
+- View assigned tasks  
+- Update status (Pending / In-Progress / Completed)  
+- Add comments and notes  
+- Receive live updates as tasks evolve  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 📌 Task Intelligence  
+- Task title, description, deadline, priority  
+- Role-based access  
+- Activity log per task  
+- Realtime state syncing using React Query/Supabase  
+- Smart filters and responsive layouts  
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 🛠️ Tech Stack  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### **Frontend**
+- React + Vite  
+- TypeScript  
+- Tailwind CSS  
+- ShadCN UI  
+- React Router  
+- Axios  
+- React Query (or Zustand)  
 
-# Step 3: Install the necessary dependencies.
-npm i
+### **Backend**
+- Node.js + Express  
+- JWT Authentication  
+- REST API architecture  
+- Nodemailer (optional email integration)  
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+### **Database**
+- PostgreSQL / Supabase  
+- Prisma or native SQL  
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 📁 Folder Structure  
 
-**Use GitHub Codespaces**
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/8d9d291c-6b0b-48c1-a326-46d7503218c9) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
